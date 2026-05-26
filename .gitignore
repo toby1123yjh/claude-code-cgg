@@ -1,0 +1,47 @@
+node_modules
+.DS_Store
+dist
+coverage
+.env
+*.log
+.idea
+.vscode
+.github/
+.githooks/
+*.suo
+*.lock
+src/utils/vendor/
+
+# AI tool runtime directories
+.agents/
+.claude/
+.codex/
+.omx/
+.debug/
+
+# Binary / screenshot files (root only)
+/*.png
+*.bmp
+
+# Agent / tool state dirs
+.swarm/
+.agents/__pycache__/
+.worktrees/
+
+# Python bytecode
+__pycache__/
+*.pyc
+logs
+
+data
+docs/
+
+# Internal docs not intended for release snapshots
+CLAUDE.md
+DEV-LOG.md
+Friends.md
+SECURITY.md
+V6.md
+learn/
+docs.json
+mint.json
